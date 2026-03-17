@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --obsidiana: #0A0805;
+  --obsidiana-sec: #060503;
+  --oro-andino: #C9A84C;
+  --texto-principal: #E8D5A3;
+  --texto-muted: #5A4E2E;
+  --rojo-tiwanaku: #8B1A1A;
+  --linea-oscura: #1A1608;
+  --linea-separador: #0F0D07;
+}
+
+@theme inline {
+  --color-obsidiana: var(--obsidiana);
+  --color-obsidiana-sec: var(--obsidiana-sec);
+  --color-oro-andino: var(--oro-andino);
+  --color-texto-principal: var(--texto-principal);
+  --color-texto-muted: var(--texto-muted);
+  --color-rojo-tiwanaku: var(--rojo-tiwanaku);
+  --color-linea-oscura: var(--linea-oscura);
+  --color-linea-separador: var(--linea-separador);
+  
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--obsidiana);
+  color: var(--texto-principal);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.glass-card {
+  background: rgba(201, 168, 76, 0.06);
+  border: 0.5px solid rgba(201, 168, 76, 0.28);
+  border-radius: 10px;
+}
+
+.pattern-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.35), transparent);
+  opacity: 0.35;
+}
+
+input, select, button {
+  font-family: inherit;
+}
+
+input::placeholder {
+  color: var(--texto-muted);
+}
+
+input:focus, select:focus, button:focus {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--obsidiana-sec);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--oro-andino);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8983f;
+}
+spline-viewer {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  background: transparent !important;
+}
+
+spline-viewer canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
